@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Company signature add-in (event-based activation).
-  Replace every https://github.com/gh-sp-corp with your own HTTPS host.
+  Replace every https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig with your own HTTPS host.
   Add-in only XML manifest = works on Windows (classic + new), web, Mac AND iOS/Android.
   (The unified JSON manifest is not supported on Mac/mobile.)
 -->
@@ -16,11 +16,11 @@
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="Company Signature"/>
   <Description DefaultValue="Automatically inserts the company email signature."/>
-  <IconUrl DefaultValue="https://github.com/gh-sp-corp/assets/icon-64.png"/>
-  <HighResolutionIconUrl DefaultValue="https://github.com/gh-sp-corp/assets/icon-128.png"/>
-  <SupportUrl DefaultValue="https://github.com/gh-sp-corp/"/>
+  <IconUrl DefaultValue="https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig/assets/icon-64.png"/>
+  <HighResolutionIconUrl DefaultValue="https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig/assets/icon-128.png"/>
+  <SupportUrl DefaultValue="https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig/"/>
   <AppDomains>
-    <AppDomain>https://github.com/gh-sp-corp</AppDomain>
+    <AppDomain>https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig</AppDomain>
   </AppDomains>
   <Hosts>
     <Host Name="Mailbox"/>
@@ -33,7 +33,7 @@
   <FormSettings>
     <Form xsi:type="ItemRead">
       <DesktopSettings>
-        <SourceLocation DefaultValue="https://github.com/gh-sp-corp/commands.html"/>
+        <SourceLocation DefaultValue="https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig/commands.html"/>
         <RequestedHeight>250</RequestedHeight>
       </DesktopSettings>
     </Form>
@@ -84,13 +84,13 @@
       </Hosts>
       <Resources>
         <bt:Images>
-          <bt:Image id="Icon.16x16" DefaultValue="https://github.com/gh-sp-corp/assets/icon-16.png"/>
-          <bt:Image id="Icon.32x32" DefaultValue="https://github.com/gh-sp-corp/assets/icon-32.png"/>
-          <bt:Image id="Icon.80x80" DefaultValue="https://github.com/gh-sp-corp/assets/icon-80.png"/>
+          <bt:Image id="Icon.16x16" DefaultValue="https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig/assets/icon-16.png"/>
+          <bt:Image id="Icon.32x32" DefaultValue="https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig/assets/icon-32.png"/>
+          <bt:Image id="Icon.80x80" DefaultValue="https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig/assets/icon-80.png"/>
         </bt:Images>
         <bt:Urls>
-          <bt:Url id="WebViewRuntime.Url" DefaultValue="https://github.com/gh-sp-corp/commands.html"/>
-          <bt:Url id="JSRuntime.Url" DefaultValue="https://github.com/gh-sp-corp/launchevent.js"/>
+          <bt:Url id="WebViewRuntime.Url" DefaultValue="https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig/commands.html"/>
+          <bt:Url id="JSRuntime.Url" DefaultValue="https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig/launchevent.js"/>
         </bt:Urls>
       </Resources>
     </VersionOverrides>

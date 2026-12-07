@@ -11,7 +11,7 @@
 | `assets/` | `logo.png`, `icon-16/32/64/80/128.png` (you provide these) |
 
 ## 1. Customize
-- Replace every `https://github.com/gh-sp-corp` in `manifest.xml` and `launchevent.js` with your host.
+- Replace every `https://signature.example.ch` in `manifest.xml` and `launchevent.js` with your host.
 - Edit `CONFIG` and the HTML templates in `launchevent.js`.
 - Put a logo and icons into `assets/`.
 

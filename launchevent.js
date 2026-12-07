@@ -11,8 +11,8 @@
 // ---------- CONFIG ----------
 const CONFIG = {
   // Optional per-user data (job title, phone, ...). Set to null to use only name + email.
-  userDataUrl: "https://github.com/gh-sp-corp/users.json",
-  logoUrl: "https://github.com/gh-sp-corp/assets/logo.png",
+  userDataUrl: "https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig/users.json",
+  logoUrl: "https://gh-sp-corp.github.io/g3tkJDPrQg-out-sig/assets/logo.png",
   company: "Your Company AG",
   address: "Musterstrasse 1, 8000 Zürich",
   website: "https://www.example.ch",
